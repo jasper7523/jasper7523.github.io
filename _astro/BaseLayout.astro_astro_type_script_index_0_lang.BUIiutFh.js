@@ -1,0 +1,1 @@
+var e=document.getElementById(`menuToggle`),t=document.getElementById(`mobileNav`);e&&t&&e.addEventListener(`click`,()=>{let n=t.classList.toggle(`open`);e.setAttribute(`aria-expanded`,String(n)),e.textContent=n?`關閉`:`選單`});
